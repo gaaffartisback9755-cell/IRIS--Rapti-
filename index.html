@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC International School</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="irislogo.png" sizes="32x32" href="/irislogo.png">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Iris English Academy</div>
+
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Admissions</a>
+      <a href="#">Academics</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Inspiring Excellence in Education</h1>
+      <p>Shaping future leaders with knowledge, discipline, and innovation.</p>
+      <button>Explore Our School</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/50/1e40af/teacher.png"/>
+      <h3>Expert Teachers</h3>
+      <p>Highly qualified and experienced faculty.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/50/1e40af/classroom.png"/>
+      <h3>Smart Classrooms</h3>
+      <p>Modern digital learning environment.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/ios-filled/50/1e40af/trophy.png"/>
+      <h3>Achievements</h3>
+      <p>Academic & extracurricular excellence.</p>
+    </div>
+  </section>
+
+  <section class="counters">
+    <div class="counter">
+      <h2 data-target="1500">0</h2>
+      <p>Students</p>
+    </div>
+    <div class="counter">
+      <h2 data-target="80">0</h2>
+      <p>Teachers</p>
+    </div>
+    <div class="counter">
+      <h2 data-target="29">0</h2>
+      <p>Years of Excellence</p>
+    </div>
+  </section>
+
+  <section class="ai-chat">
+    <h2>Ask Our School AI Assistant</h2>
+    <div class="chat-box" id="chatBox"></div>
+    <input type="text" id="userInput" placeholder="Ask a question..." />
+    <button onclick="askAI()">Send</button>
+  </section>
+
+  <footer class="footer">© 2025 ABC International School</footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
